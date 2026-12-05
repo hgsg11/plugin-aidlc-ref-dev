@@ -20,7 +20,7 @@
     {
       "name": "ticket-to-pr-lite",
       "source": "./plugins/ticket-to-pr-lite",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "description": "Lightweight ticket implementation without AIDLC: an implement-verify-review loop in fresh-context agents. Asks nothing and ends in a commit by default; spec check, approval, and PR are configurable."
     },
     {

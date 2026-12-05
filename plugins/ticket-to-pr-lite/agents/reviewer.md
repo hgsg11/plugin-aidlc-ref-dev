@@ -31,9 +31,9 @@ you write or the line you return.
 
 ## Later rounds
 
-From round 2, read `<workdir>/review-<round - 1>-<aspect>.md` first. Drop an
-earlier finding the code now fixes; carry one that still applies forward
-under the same ID. Number new findings after the highest earlier ID.
+From round 2, read the latest earlier `<workdir>/review-<n>-<aspect>.md`
+first, if one exists. Drop an earlier finding the code now fixes; carry one
+that still applies forward under the same ID. Number new findings after the highest earlier ID.
 
 ## Output
 

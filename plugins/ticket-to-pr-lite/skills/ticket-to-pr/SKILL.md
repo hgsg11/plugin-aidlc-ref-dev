@@ -128,12 +128,14 @@ Run at most four rounds: the first implementation plus three fix rounds.
    `<workdir>/findings-<round>.md` listing each failed command and its log
    path, and go to the next round without running the reviewers.
 5. When every command passes, dispatch `ticket-to-pr-lite:reviewer` once per
-   review aspect, all in parallel, each with the aspect name, the work
-   directory, and the round. Each writes
-   `<workdir>/review-<round>-<aspect>.md` and returns its finding count.
-6. If every reviewer reports zero findings, go to Phase 3. Otherwise write
-   `<workdir>/findings-<round>.md` listing the review files that have
-   findings, and go to the next round.
+   review aspect that has not passed yet, all in parallel, each with the
+   aspect name, the work directory, and the round. Each writes
+   `<workdir>/review-<round>-<aspect>.md` and returns its finding count. An
+   aspect passes when its reviewer reports zero findings; do not dispatch it
+   again in later rounds.
+6. If every aspect has passed, go to Phase 3. Otherwise write
+   `<workdir>/findings-<round>.md` listing the review files of this round
+   that have findings, and go to the next round.
 7. If the fourth round still has failures or findings, stop. Do not commit,
    push, or open a PR. Tell the person which checks or findings remain and
    where the files are.
