@@ -69,8 +69,9 @@ acceptance criteria or a completion checklist before starting it.
    and `traceability.md` (criterion to tests). The coordinator runs the `fix`
    commands, then the `verify` commands; only when they pass do the reviewers
    run in parallel, one per `agents/reviewer-*.md` file. Every finding must be
-   fixed, however minor. The loop allows the first implementation plus three
-   fix rounds; anything left after that stops the run without a commit.
+   fixed, however minor. An aspect whose review reports no findings passes and
+   is not reviewed again in later rounds. The loop allows the first
+   implementation plus three fix rounds; anything left after that stops the run without a commit.
 3. **Deliver**, by `delivery` in `config.json`:
    - `commit` (default): the coordinator commits the change and reports the
      criterion-to-test mapping in `traceability.md`. It does not push or open

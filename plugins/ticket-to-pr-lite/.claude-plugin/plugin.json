@@ -1,6 +1,6 @@
 {
   "name": "ticket-to-pr-lite",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Implements a GitHub issue by looping implementation, verification, and five reviews in fresh-context agents until clean. By default it asks nothing and ends with a commit; a spec check, one approval, and a pull request are configurable.",
   "author": {
     "name": "hgsg11"
